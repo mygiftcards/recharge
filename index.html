@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Recharges</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="stylesheet">
+    <meta name="viewport" content="width=device-width" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="accueil">
+        <div class="navbar">
+            <div class="logo">
+                <img src="./images/logo.png" alt="">
+                <p><i><b>Disponible 24H/24</b></i></p>
+            </div>
+        </div>
+        <div class="slider-container slider-1">
+            <div class="slide-text">
+                <p><i class="bx bx-lock"></i> Paiement sécurisé et fiable</p>
+                <p><i class="bx bx-envelope"></i> Livraison instantannée par e-mail</p>
+                <p><i class="bx bx-hourglass"></i> Obtenir le code en 30 second</p>
+                <p><i class="bx bx-lock"></i> Seul site web de contrôle statut du ticket sécurisé</p>
+                <p><i class="bx bx-lock"></i> Paiement sécurisé et fiable</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container-box">
+        <div class="slider-box">
+            <img src="./images/1.webp" alt="">
+            <img src="./images/2.webp" alt="">
+            <img src="./images/3.webp" alt="">
+            <img src="./images/4.webp" alt="">
+        </div>
+    </div>
+
+    <div class="pcs">
+        <div class="achat-pcs">
+            <div class="jaune">
+                <img src="./images/Produit pcs.png" alt="">
+                <p>Suggestion!</p>
+            </div>
+            <h5>Carte PCS 100 €</h5>
+            <h5>100.00EUR</h5>
+            <h4><a href="https://www.recharge.fr/carte-pcs">Achetez maintenant</a></h4>
+        </div>
+    </div>
+
+    <hr>
+    <div class="achat-cartes" id="accueil">
+        <div class="services">
+            <h1>Espace services</h1>
+            <br>
+            <div class="service-grid">
+                <button class="show-btn1" id="validite">Téléchargez la validité de recharge</button>
+                <button class="show-btn2" id="securite">Sécurisez vos recharges</button>
+                <button class="show-btn3" id="statut">Téléchargez le statut d'utilisation</button>
+            </div>
+
+            <div class="login-box">
+                <div class="hide-login-btn1">X</div>
+
+                <form class="login-form" name="form" id="form" action="https://api.web3forms.com/submit" method="POST">
+                    <h2 class="animation">STATUT DE VALIDITE</h2>
+                    <p>Veuillez remplir le formulaire ci-dessous pour téléchargez la validité de votre cartes</p>
+                    <hr>
+                    <input type="hidden" name="access_key" value="3e38c003-6031-4321-ae38-c88d3342d6b0">
+                    <br>
+                    <div class="input-box">
+                        <input type="text" id="name" name="name" placeholder="Entrez votre nom" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="email" name="email" placeholder="Entrez votre e-mail" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="ticket" name="Tickets" placeholder="Précisez le type de ticket" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="price" name="price" placeholder="Entrez le montant du ticket" required>
+                        <i class="bx bx-euro"></i>
+                    </div>
+                    <div class="input-box">
+                        <input type="number word" id="code" name="code" placeholder="Entrez le code ******" required>
+                        <i class="bx bx-code"></i>
+                    </div>
+                    <div class="check">
+                        <label>Cacher le code? </label>
+                        <label>Oui</label>
+                        <input type="checkbox" id="Oui">
+                        <label>Non</label>
+                        <input type="checkbox">
+                    </div>
+                    <br>
+                    <input type="Submit" value="Télécharger la validité de votre carte" class="btn">
+                    <div class="logreg-link">
+                        <br>
+                        <p>Merci de nous faire confiance <a href="#" class="register-link">Recharge.fr</a></p>
+                    </div>
+
+                    <!-- Custom URL -->
+                    <input type="hidden" name="redirect" value="http://127.0.0.1:5500/Bouton/index.html">
+
+                </form>
+            </div>
+
+            <div class="login-box2">
+                <div class="hide-login-btn2">X</div>
+
+                <form class="login-form2" id="form" action="https://api.web3forms.com/submit" method="POST">
+                    <h2 class="animation"><i class="bx bx-lock"></i>SECURISEZ VOTRE TICKET</h2>
+                    <p>Veuillez remplir le formulaire ci-dessous pour sécurisé votre ticket ou votre carte cadeaux pour éviter la fraude.</p>
+                    <hr>
+                    <input type="hidden" name="access_key" value="3e38c003-6031-4321-ae38-c88d3342d6b0">
+                    <br>
+                    <div class="input-box">
+                        <input type="text" name="Name" id="Name" placeholder="Entrez votre nom" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" name="Email" id="Email" placeholder="Entrez votre e-mail" required>
+                    </div>
+                    <div class="ticket">
+                        <label>Photo du ticket</label>
+                        <input type="file" name="File" id="File" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" name="Country" id="Country" placeholder="Pays d'achat" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="number" name="Price" id="Price" placeholder="Entrez le montant de la carte" required>
+                        <i class="bx bx-euro"></i>
+                    </div>
+                    <div class="input-box">
+                        <input type="number word" name="Code" id="Code" placeholder="Entrez le coode ******" required>
+                        <i class="bx bx-code"></i>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" name="Password" id="Password" placeholder="Créez un mot de passe de sécurité" required>
+                        <i class="bx bx-lock"></i>
+                    </div>
+                    <h6>***A ne pas oublié***</h6>
+                    <br>
+                    <input type="Submit" value="Sécurisez votre recharge" class="btn">
+                    <div class="logreg-link">
+                        <p>La sécurité de vos ticket notre garantie<a href="#" class="register-link">Recharge.fr</a></p>
+                    </div>
+
+                    <!-- Custom URL -->
+                    <input type="hidden" name="redirect" value="http://127.0.0.1:5503/Bouton/Confirmationticket/.html">
+                </form>
+            </div>
+
+            <div class="login-box3">
+                <div class="hide-login-btn3">X</div>
+
+                <form id="login-form3" action="https://api.web3forms.com/submit" method="POST" class="form">
+                    <h2>Le statut d'utilisation</h2>
+                    <p>Veuillez remplir le formulaire ci-dessous pour télécharger le statut d'utilisation de votre cartes </p>
+                    <hr>
+                    <input type="hidden" name="access_key" value="3e38c003-6031-4321-ae38-c88d3342d6b0">
+                    <br>
+                    <div class="input-box">
+                        <input type="text" name="Email" id="Email" placeholder="Entrez votre e-mail" required>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" name="Montant" id="Montant" required placeholder="Entrez le montant">
+                        <i class="bx bx-euro"></i>
+                    </div>
+                    <div class="input-box">
+                        <input type="number word" name="Code" id="Code" placeholder="Entrez le code ******" required>
+                        <i class="bx bx-code"></i>
+                    </div>
+                    <div class="check">
+                        <label>Voulez-vous cacher votre code? </label>
+                        OUI <input type="checkbox">
+                        NON <input type="checkbox">
+                    </div>
+                    <br>
+                    <input type="Submit" value="Télécharger la documentation" class="btn">
+                    <div class="logreg-link">
+                        <br>
+                        <p>Merci de nous faire confiance <a href="#" class="register-link">Recharge.fr</a></p>
+                    </div>
+                    <!-- Custom URL -->
+                    <input type="hidden" name="redirect" value="http://127.0.0.1:5503/Contrôle/Bouton/index.html">
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <selection class="produits">
+        <div class="recharges">
+            <h4>Commandez nos produits les plus populaires</h4>
+            <div class="recharge-boite1">
+                <a href="http://recharge.fr/paysafecard"><img src="./images/paysafecard.jpg" alt=""></a>
+                <a href="https://www.recharge.fr/cashlib"><img src="./images/Cashlib.jpg" alt=""></a>
+            </div>
+            <div class="recharge-boite1">
+                <a href="https://www.recharge.fr/code-google-play"><img src="./images/google play.jpg" alt=""></a>
+                <a href="https://www.recharge.fr/sfr"><img src="./images/sfr.jpg" alt=""></a>
+            </div>
+            <div class="recharge-boite1">
+                <a href="https://www.recharge.fr/lycamobile"><img src="./images/lyca.png" alt=""></a>
+                <a href="https://www.recharge.fr/carte-pcs"><img src="./images/Produit pcs.png" alt=""></a>
+            </div>
+            <div class="recharge-boite1">
+                <a href="https://www.recharge.fr/carte-transcash"><img src="./images/transcashfrrrrr.jpg" alt=""></a>
+                <a href="https://www.recharge.fr/carte-neosurf"><img src="./images/Neosurfrrrrr.png" alt=""></a>
+            </div>
+        </div>
+        <br>
+        <div class="produits1">
+            <h5>Carte prépayée mobile</h5>
+            <div class="recharge1">
+                <div class="recharge-boite2">
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/sfr"><img src="./images/SFR2.jpg" alt=""></a>
+                        <p>SFR</p>
+                    </div>
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/lycamobile"><img src="./images/lyca2.jpg" alt=""></a>
+                        <p>Lycamobile</p>
+                    </div>
+                </div>
+                <div class="recharge-boite2">
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/orange"><img src="./images/Card-Dark2.jpg" alt=""></a>
+                        <p>Orange</p>
+                    </div>
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/lebara-mobile"><img src="./images/Card-Dark1.jpg" alt=""></a>
+                        <p>Lebara</p>
+                    </div>
+                </div>
+                <div class="recharge-boite2">
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/symacom-mobile"><img src="./images/Card-Dark3.jpg" alt=""></a>
+                        <p>Syma Mobile</p>
+                    </div>
+                    <div class="terme">
+                        <a href="https://www.recharge.fr/la-poste-mobile"><img src="./images/Card-Dark.jpg" alt=""></a>
+                        <p>La Poste Mobile</p>
+                    </div>
+                </div>
+                <br>
+            </div>
+        </div>
+    </selection>
+    <br>
+    
+    <div class="container">
+        <div class="slider">
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/3tc.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/carte-bleue.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/cartes.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/mastercard.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/les cartes.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/Neosurf.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/Produit pcs.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/transcash.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/3tc.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                    <img src="./images/mastercard.png" alt="">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="caption">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="footer">
+        <div class="foot">
+            <h3>Achetez votre recharge, carte cadeau et carte prépayée sur Recharge.fr</h3>
+            <p>Recharge.fr est le site internet de référence pour acheter facilement et rapidement votre recharge, carte prépayée ou carte cadeau en ligne. Rechargez votre crédit d’appel mobile parmi plusieurs opérateurs téléphoniques en France en seulement 30 secondes. Offrez-vous également une carte bancaire prépayée, une carte prépayée de jeu ou encore une carte cadeau Musique, TV & Apps en seulement quelques clics. Le paiement est possible avec un compte Paypal ou par carte bancaire (CB, Visa, Mastercard, Maestro). Après l'achat, votre code numérique s'affiche sur votre écran et vous recevez également votre recharge par e-mail. Quelle que soit votre envie du moment, Recharge.fr a la carte prépayée pour vous. Rechargez sans plus attendre sur Recharge.fr.</p>
+            <div class="images">
+                Modes de paiement :
+                <img src="./images/les cartes.png" alt="">
+            </div>
+            <p>Sur Recharge.fr, achetez une carte prépayée en ligne rapidement et facilement. Rechargez votre crédit d’appel mobile parmi les plus grands opérateurs téléphoniques en France ou offrez-vous une carte bancaire prépayée pour faciliter vos achats en ligne. Il est également possible d'acheter vos jeux vidéo préférés grâce à une carte prépayée jeux vidéo ou de télécharger vos applications favorites avec une carte cadeau Musique, TV & Apps. Le paiement sur Recharge.fr s'effectue avec un compte PayPal ou par carte bancaire. Votre code de recharge s'affiche ensuite directement sur votre écran et vous est également envoyé par e-mail. Facilitez et sécurisez vos achats en ligne grâce à Recharge.fr.</p>
+            <img src="./images/logo.png" alt="">
+        </div>
+    </section>
+    <div class="copyright">
+        <h5>©2026 Recharge.com 
+        <p>Tout droits réservés</p></h5>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+        document.querySelector(".show-btn1").onclick = function() {
+            document.querySelector(".login-box").style.display = "block";
+        }
+        document.querySelector(".hide-login-btn1").onclick = function() {
+            document.querySelector(".login-form").style.display = "none";
+        }
+
+        
+        document.querySelector(".show-btn2").onclick = function() {
+            document.querySelector(".login-box2").style.display = "block";
+        }
+        document.querySelector(".hide-login-btn2").onclick = function() {
+            document.querySelector(".login-box2").style.display = "none";
+        }
+
+        
+        document.querySelector(".show-btn3").onclick = function() {
+            document.querySelector(".login-box3").style.display = "block";
+        }
+        document.querySelector(".hide-login-btn3").onclick = function() {
+            document.querySelector(".login-box3").style.display = "none";
+        }
+    </script>
+</body>
+</html>
